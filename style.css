@@ -31,3 +31,14 @@ h1, h2 {
 header h1 {
   color: white;
 }
+
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+  }
+
+  nav a {
+    margin-left: 0;
+    margin-right: 16px;
+  }
+}
